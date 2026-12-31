@@ -1,0 +1,1 @@
+{"autoload":{"psr-4":{"ShopwareExporter\\":"src/"}},"description":"Export Shopware 6 products to CSV via the Admin API (OAuth2 client credentials, pagination, demo mode).","license":"MIT","name":"aosdan/shopware-api-exporter","require":{"ext-curl":"*","ext-json":"*","php":">=8.1"},"scripts":{"demo":"php bin/export-products.php --demo","test":"php tests/run.php"},"type":"project"}
